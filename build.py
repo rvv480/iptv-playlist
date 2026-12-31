@@ -34,6 +34,7 @@ import ssl
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from collections import defaultdict
@@ -357,6 +358,59 @@ def check_one(st: dict, timeout: float) -> tuple[str, str]:
         return "soft", ""
 
 
+def _get(url: str, st: dict, timeout: float, limit: int | None = None) -> bytes:
+    headers = {"User-Agent": st.get("ua") or UA_DEFAULT}
+    if st.get("ref"):
+        headers["Referer"] = st["ref"]
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout,
+                                context=ssl.create_default_context()) as r:
+        return r.read(limit) if limit else r.read()
+
+
+def speed_one(st: dict, timeout: float) -> bool | None:
+    """Успевает ли поток грузиться быстрее, чем показывается (HLS).
+    Качаем один свежий кусок видео и сравниваем время загрузки с его длительностью.
+    True - быстрый, False - тормозит, None - не удалось проверить."""
+    try:
+        url = st["url"]
+        text = _get(url, st, timeout, 200_000).decode("utf-8", "replace")
+        if "#EXT-X-STREAM-INF" in text:            # главный список: берём вариант поменьше (как ТВ-плеер на старте)
+            best = None
+            lines = text.splitlines()
+            for i, ln in enumerate(lines):
+                if ln.startswith("#EXT-X-STREAM-INF"):
+                    m = re.search(r"BANDWIDTH=(\d+)", ln)
+                    bw = int(m.group(1)) if m else 10**9
+                    nxt = next((x.strip() for x in lines[i + 1:] if x.strip() and not x.startswith("#")), None)
+                    if nxt and (best is None or bw < best[0]):
+                        best = (bw, nxt)
+            if not best:
+                return None
+            url = urllib.parse.urljoin(url, best[1])
+            text = _get(url, st, timeout, 200_000).decode("utf-8", "replace")
+        segs, dur = [], None
+        for ln in text.splitlines():
+            if ln.startswith("#EXTINF:"):
+                try:
+                    dur = float(ln[8:].split(",")[0])
+                except ValueError:
+                    dur = None
+            elif ln.strip() and not ln.startswith("#") and dur:
+                segs.append((dur, urllib.parse.urljoin(url, ln.strip())))
+                dur = None
+        if not segs:
+            return None
+        d, seg = segs[-2] if len(segs) > 1 else segs[-1]   # почти живой край эфира
+        t0 = time.monotonic()
+        data = _get(seg, st, max(timeout, d * 2), 30_000_000)
+        took = time.monotonic() - t0
+        if len(data) < 1000:
+            return None
+        return took < d * 0.7                        # запас 30%: иначе на слабом Wi-Fi будет «буферизация»
+    except Exception:
+        return False
+
+
 def check_all(chans: dict, cfg: dict, state_file: Path) -> dict:
     c = cfg["check"]
     state = json.loads(state_file.read_text("utf-8")) if state_file.exists() else {}
@@ -369,6 +423,19 @@ def check_all(chans: dict, cfg: dict, state_file: Path) -> dict:
             res[fut[f]] = f.result()
             if i % 200 == 0:
                 print(f"    {i}/{len(urls)}", flush=True)
+    # скорость: только каналы для Сони (детские, музыка) и только на ПК (из Украины, как у зрителя)
+    speed_groups = tuple(c.get("speed_groups", []))
+    speed = {}
+    if speed_groups and not CLOUD:
+        want = {s["url"]: s for ch in chans.values() if ch["group"].startswith(speed_groups)
+                for s in ch["streams"] if res.get(s["url"], ("",))[0] == "ok"}
+        print(f"  проверяю скорость {len(want)} потоков (детские, музыка) ...", flush=True)
+        with cf.ThreadPoolExecutor(8) as ex:
+            fut = {ex.submit(speed_one, s, c["timeout_sec"]): u for u, s in want.items()}
+            for f in cf.as_completed(fut):
+                speed[fut[f]] = f.result()
+        slow = sum(1 for v in speed.values() if v is False)
+        print(f"    тормозят: {slow} из {len(want)}", flush=True)
     today = dt.date.today().isoformat()
     new_state = {}
     for u, (r, kind) in res.items():
@@ -382,6 +449,8 @@ def check_all(chans: dict, cfg: dict, state_file: Path) -> dict:
             # каналы часто закрыты по стране - такие ответы не считаем, судим только по ПК
             s["soft"] += 1
         s["now"] = r
+        if u in speed and speed[u] is not None:
+            s["slow"] = not speed[u]           # в облаке скорость не меряем - остаётся прошлая отметка с ПК
         new_state[u] = s
     state_file.parent.mkdir(parents=True, exist_ok=True)
     state_file.write_text(json.dumps(new_state, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
@@ -433,6 +502,8 @@ def write_outputs(chans: dict, cfg: dict, health: dict | None, out: Path, skippe
         sts = ch["streams"]
         if health is not None:
             sts = [s for s in sts if alive(health[s["url"]], cfg)]
+            if ch["group"].startswith(tuple(cfg["check"].get("speed_groups", []))):
+                sts = [s for s in sts if not health[s["url"]].get("slow")]
             for s in sts:
                 s["status"] = health[s["url"]]["now"]
                 if health[s["url"]].get("kind"):
