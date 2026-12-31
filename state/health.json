@@ -14,46 +14,46 @@
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=avtoradio_fm": {
-"dead": 1,
+"dead": 2,
 "kind": "hls",
 "last_ok": "2026-12-31",
 "now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=pravda_lviv": {
-"dead": 0,
+"dead": 1,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=suspilne-donbas": {
-"dead": 0,
+"dead": 1,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=viasat_action": {
-"dead": 5,
+"dead": 6,
 "last_ok": "2026-12-28",
 "now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=viasat_comedy": {
-"dead": 5,
+"dead": 6,
 "last_ok": "2026-12-28",
 "now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=viasat_kino": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://138.201.201.47/playlist.php?id=viasat_world": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -65,115 +65,115 @@
 "soft": 6
 },
 "http://176.118.197.101/1HD/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/2x2/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Bollywood_HD/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/CTC/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Evrokino/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Illuzion+/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/KHL/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/KinoTvHD/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Komediya/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/MirSeriala/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Nostalgiya/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/RBK/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Retro/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/Rossiya24/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/RossiyaHD/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/START_AIR/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/TB3/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/THT/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://176.118.197.101/TNT4/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -1189,13 +1189,13 @@
 "soft": 6
 },
 "http://31.222.235.15/mosfilm/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://45.11.139.43:8555/8kanal/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -1221,13 +1221,13 @@
 "soft": 0
 },
 "http://45.153.24.78/STS/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://45.153.24.78/TNT/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -1301,19 +1301,19 @@
 "soft": 0
 },
 "http://77.232.131.211/Rossiya24/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://77.232.131.211/Sapfir/manifest.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://77.232.131.211/TravelAdventureHD/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -1509,13 +1509,13 @@
 "soft": 0
 },
 "http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -1549,7 +1549,7 @@
 "soft": 0
 },
 "http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2130,7 +2130,7 @@
 "soft": 0
 },
 "http://sirius.greenhosting.ru/Kino24Ru/video.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2213,13 +2213,13 @@
 "soft": 0
 },
 "http://ukr.ukrainske.tv/134/keytvainua/video.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "http://v4.proofix.ru/okino-tv/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2266,7 +2266,7 @@
 "soft": 6
 },
 "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "2026-12-28",
 "now": "dead",
 "soft": 0
@@ -2279,7 +2279,7 @@
 "soft": 0
 },
 "https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8": {
-"dead": 1,
+"dead": 2,
 "last_ok": "",
 "now": "dead",
 "soft": 6
@@ -2340,7 +2340,7 @@
 "soft": 6
 },
 "https://autopilot.catcast.tv/content/37909/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2461,28 +2461,28 @@
 "soft": 6
 },
 "https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8": {
-"dead": 0,
-"kind": "hls",
-"last_ok": "2026-12-31",
-"now": "ok",
-"soft": 0
-},
-"https://cdn-dvr.ntv.ru/Balabol/index.m3u8": {
 "dead": 1,
 "kind": "hls",
 "last_ok": "2026-12-31",
 "now": "dead",
 "soft": 0
 },
-"https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8": {
-"dead": 0,
+"https://cdn-dvr.ntv.ru/Balabol/index.m3u8": {
+"dead": 2,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "dead",
+"soft": 0
+},
+"https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8": {
+"dead": 1,
+"kind": "hls",
+"last_ok": "2026-12-31",
+"now": "dead",
 "soft": 0
 },
 "https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8": {
-"dead": 2,
+"dead": 3,
 "kind": "hls",
 "last_ok": "2026-12-29",
 "now": "dead",
@@ -2496,17 +2496,17 @@
 "soft": 0
 },
 "https://cdn-dvr.ntv.ru/Shef/index.m3u8": {
-"dead": 2,
+"dead": 0,
 "kind": "hls",
-"last_ok": "2026-12-29",
-"now": "dead",
+"last_ok": "2026-12-31",
+"now": "ok",
 "soft": 0
 },
 "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8": {
-"dead": 2,
+"dead": 0,
 "kind": "hls",
-"last_ok": "2026-12-29",
-"now": "dead",
+"last_ok": "2026-12-31",
+"now": "ok",
 "soft": 0
 },
 "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8": {
@@ -2545,55 +2545,55 @@
 "soft": 0
 },
 "https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
 },
 "https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8": {
-"dead": 6,
+"dead": 7,
 "last_ok": "",
 "now": "dead",
 "soft": 1
@@ -2655,103 +2655,103 @@
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2785,19 +2785,19 @@
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/ua_infinitas_tv/7tvod-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -2810,7 +2810,7 @@
 "soft": 0
 },
 "https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -3069,7 +3069,7 @@
 "soft": 0
 },
 "https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -3215,37 +3215,37 @@
 "soft": 0
 },
 "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8": {
-"dead": 1,
+"dead": 2,
 "kind": "hls",
 "last_ok": "2026-12-31",
 "now": "dead",
 "soft": 0
 },
 "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8": {
-"dead": 2,
+"dead": 3,
 "kind": "hls",
 "last_ok": "2026-12-29",
 "now": "dead",
 "soft": 0
 },
 "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8": {
-"dead": 2,
+"dead": 0,
 "kind": "hls",
-"last_ok": "2026-12-29",
-"now": "dead",
+"last_ok": "2026-12-31",
+"now": "ok",
 "soft": 0
 },
 "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8": {
-"dead": 1,
+"dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "dead",
+"now": "ok",
 "soft": 0
 },
 "https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8": {
@@ -3317,7 +3317,7 @@
 "soft": 0
 },
 "https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -3351,19 +3351,19 @@
 "soft": 0
 },
 "https://langate.tv/promin/live_720/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://live-3.otcnet.ru/GulliGirl/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://live-3.otcnet.ru/Tiji/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -4643,13 +4643,13 @@
 "soft": 0
 },
 "https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -4893,7 +4893,7 @@
 "soft": 0
 },
 "https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -4960,7 +4960,7 @@
 "soft": 0
 },
 "https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8": {
-"dead": 1,
+"dead": 2,
 "last_ok": "",
 "now": "dead",
 "soft": 6
@@ -5355,13 +5355,13 @@
 "soft": 0
 },
 "https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://stream.smotrim.ru/hls2/static/playlist_4.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -5381,13 +5381,13 @@
 "soft": 0
 },
 "https://stream.uagit.tv/gittv.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://stream.ztv.zp.ua/hls/live.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -5424,14 +5424,14 @@
 "dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "soft",
 "soft": 0
 },
 "https://streaming.televizor-24-tochka.ru/live/18.m3u8": {
 "dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "soft",
 "soft": 0
 },
 "https://streaming.televizor-24-tochka.ru/live/19.m3u8": {
@@ -5452,7 +5452,7 @@
 "dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "soft",
 "soft": 0
 },
 "https://streaming.televizor-24-tochka.ru/live/211.m3u8": {
@@ -5487,7 +5487,7 @@
 "dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "soft",
 "soft": 0
 },
 "https://streaming.televizor-24-tochka.ru/live/25.m3u8": {
@@ -5557,7 +5557,7 @@
 "dead": 0,
 "kind": "hls",
 "last_ok": "2026-12-31",
-"now": "ok",
+"now": "soft",
 "soft": 0
 },
 "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8": {
@@ -5659,7 +5659,7 @@
 "soft": 0
 },
 "https://tv.a21network.ru/stream/37909/index.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
@@ -5707,19 +5707,19 @@
 "soft": 0
 },
 "https://uiptv.do.am/1ufc/000000006/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://uiptv.do.am/1ufc/602079679/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
 },
 "https://uiptv.do.am/1ufc/701293058/playlist.m3u8": {
-"dead": 7,
+"dead": 8,
 "last_ok": "",
 "now": "dead",
 "soft": 0
