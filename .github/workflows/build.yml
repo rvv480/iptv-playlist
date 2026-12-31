@@ -5,6 +5,7 @@ on:
     - cron: "17 2 * * *"      # каждый день в 02:17 UTC (04:17 по Киеву зимой)
   workflow_dispatch:           # кнопка "Run workflow" для ручного запуска
   push:
+    branches: [main]           # выпуски «Сони» (метки v4, v5...) сборку не запускают
     paths:
       - "config.toml"
       - "build.py"
@@ -22,6 +23,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main              # всегда самая свежая версия, а не та, что была на момент запуска
 
       - uses: actions/setup-python@v5
         with:
@@ -37,7 +40,12 @@ jobs:
           git add dist state
           if git diff --cached --quiet; then
             echo "Изменений нет"
-          else
-            git commit -m "Плейлист $(date -u +%Y-%m-%d)"
-            git push
+            exit 0
           fi
+          git commit -m "Плейлист $(date -u +%Y-%m-%d)"
+          # пока шла сборка, могли выложить что-то с ПК: забираем и кладём свой результат сверху
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1
