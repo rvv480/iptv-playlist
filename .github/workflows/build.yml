@@ -1,0 +1,43 @@
+name: Сборка плейлиста
+
+on:
+  schedule:
+    - cron: "17 2 * * *"      # каждый день в 02:17 UTC (04:17 по Киеву зимой)
+  workflow_dispatch:           # кнопка "Run workflow" для ручного запуска
+  push:
+    paths:
+      - "config.toml"
+      - "build.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Сборка
+        run: python build.py
+
+      - name: Сохранить результат
+        run: |
+          git config user.name  "playlist-bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add dist state
+          if git diff --cached --quiet; then
+            echo "Изменений нет"
+          else
+            git commit -m "Плейлист $(date -u +%Y-%m-%d)"
+            git push
+          fi
